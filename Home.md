@@ -5,10 +5,15 @@ EasyVPN is a tool to enable you to access your remote intranet contents from any
 EasyVPN includes EasyVPNSerer and EasyVPNClient
 
 EasyVPNServer needs to be deployed to a machine with public ip address.
-EasyVPNClient should be launched on a machine within the intranet, and then you'll be able to access your intranet resource from wherever you want.
-
-EasyVPNServer
 Usage: java EasyVPNServer <remote port number> <local port number>
+  - remote port number: on which port you want your EasyVPNClient to connect with the EasyVPNServer
+  - local port number: on which port you want your network clients like putty, winscp or mRemoteN to connect  
 
-EasyVPNClient:
+EasyVPNClient should be launched on a machine within the intranet, and then you'll be able to access your intranet resource from wherever you want.
 Usage: java EasyVPNClient <EasyVPNServer host name> <port number> <Service Host Name> <Service Port Number>
+  - EasVPNServer host name: the host name or ip address of your EasyVPNServer
+  - port number: the remote port number when you start your EasyVPNServer
+  - Service Host Name: the host name or ip address of the intranet machine you want to connect to
+  - Service port Number: the port number that your network client used to connect to the intranet resource, e.g, 22 for SSH, 3389 for RDP etc.
+
+e.g, after EasyVPNServer is launched, you can run 
