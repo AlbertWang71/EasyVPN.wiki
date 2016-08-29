@@ -25,6 +25,8 @@ e.g, you can launch the EasyVPNServer on your VM or machine with public IP addre
 
       java EasyVPNServer 8888 8889
  
-after EasyVPNServer is launched, you can then launch EasyVPNClient from a intranet machine to enable you to SSH to a intranet machine 192.168.1.88 like below:
+After EasyVPNServer is launched, you can then launch EasyVPNClient from a intranet machine to enable you to SSH to a intranet machine 192.168.1.88 like below:
 
       java EasyVPNClient easyvpn.tomwang.com 8888 192.168.1.88 22
+
+And then you can use your ssh client from anywhere to ssh to 192.168.1.88 by connecting to port 8889 or your EasyVPNServer. 
