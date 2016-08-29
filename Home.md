@@ -6,7 +6,8 @@ EasyVPN is a tool to enable you to access your remote intranet contents from any
 ## How to run the tool 
 EasyVPN includes EasyVPNSerer and EasyVPNClient
 
-EasyVPNServer needs to be deployed to a machine with public ip address.
+EasyVPNServer needs to be deployed to a machine with public ip address, e.g, an Amazon EC2 VM.
+
 Usage: 
 java EasyVPNServer `remote port number` `local port number`
   - remote port number: on which port you want your EasyVPNClient to connect with the EasyVPNServer
