@@ -1,4 +1,4 @@
-Welcome to the EasyVPN wiki!
+# Welcome to the EasyVPN wiki!
 
 EasyVPN is a tool to enable you to access your remote intranet contents from anywhere, you can use whatever clients like putty, WinSCP or mRemoteN to access your remote machine, file system or remote desktop.
 
