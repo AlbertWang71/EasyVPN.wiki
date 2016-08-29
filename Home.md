@@ -21,4 +21,7 @@ Usage: java EasyVPNClient `EasyVPNServer host name` `port number` `Service Host 
   - Service Host Name: the host name or ip address of the intranet machine you want to connect to
   - Service port Number: the port number that your network client used to connect to the intranet resource, e.g, 22 for SSH, 3389 for RDP etc.
 
-e.g, after EasyVPNServer is launched, you can run 
+e.g, you can launch the EasyVPNServer on your VM or machine with public IP address(e.g, easyvpn.tomwang.com) like following:
+   java EasyVPNServer 8888 8889 
+after EasyVPNServer is launched, you can then launch EasyVPNClient from a intranet machine to enable you to SSH to a intranet machine 192.168.1.88 like below:
+  java EasyVPNClient easyvpn.tomwang.com 8888 192.168.1.88 22
