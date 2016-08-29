@@ -7,7 +7,7 @@ EasyVPN is a tool to enable you to access your remote intranet contents from any
 EasyVPN includes EasyVPNSerer and EasyVPNClient
 
 EasyVPNServer needs to be deployed to a machine with public ip address.
-Usage: java EasyVPNServer <remote port number> <local port number>
+Usage: "java EasyVPNServer <remote port number> <local port number>"
   - remote port number: on which port you want your EasyVPNClient to connect with the EasyVPNServer
   - local port number: on which port you want your network clients like putty, winscp or mRemoteN to connect  
 
