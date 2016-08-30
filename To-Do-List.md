@@ -1,0 +1,1 @@
+Consider to support multiple users with authentication and multiple processes/threads without impact to each other. 
