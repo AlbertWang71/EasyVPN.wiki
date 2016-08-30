@@ -30,3 +30,6 @@ After EasyVPNServer is launched, you can then launch EasyVPNClient from a intran
       java EasyVPNClient easyvpn.tomwang.com 8888 192.168.1.88 22
 
 And then you can use your ssh client from anywhere to ssh to 192.168.1.88 by connecting to port 8889 or your EasyVPNServer. 
+
+## How it work
+EasyVPNClient opens a socket to your intranet service(connection1), and at the mean time, it connects with the EasyVPNServer(connection2); And then when network client like SSH connects with EasyVPNServer, another connection(connection3) will be created. All your inputs to the network client will pass through EasyVPNServer and be forwarded to connection2 to the EasyVPNClient and then to the intranet service via connection 1; At the mean time, all server response from the intranet service will be forwarded to the network client in the reverse direction.    
