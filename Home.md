@@ -31,8 +31,15 @@ After EasyVPNServer is launched, you can then launch EasyVPNClient from a intran
 
 And then you can use your ssh client from anywhere to ssh to 192.168.1.88 by connecting to port 8889 or your EasyVPNServer. 
 
-## How it work
+## How it works
 EasyVPNClient opens a socket connection to your intranet service(connection1), and at the mean time, it connects with the EasyVPNServer(connection2); And then when network client like SSH connects with EasyVPNServer, another connection(connection3) will be created. All your inputs to the network client will pass through EasyVPNServer and be forwarded to connection2 to the EasyVPNClient and then to the intranet service via connection 1; At the mean time, all server response from the intranet service will be forwarded to the network client in the reverse direction.  
 
 Just like the switch in telecommunication, when user A calls user B, user A make a call via base station to the switch, the switch will then page and make another call to the user via maybe other switch and then base station, after both calls are made, then the switch will connect the call legs of these 2 calls. 
 The difference in EasyVPN's implementation is that A(EasyVPNClient) makes a call to the switch (EasyVPNServer), B(network client like putty) makes a call to the switch also, and then the switch connect the call legs of the 2 calls.   
+
+## Best practice
+Assume you have a linux machine in your intranet env  (e.g company office) 
+- you can launch EasyVPNClient at your office to open a SSH connection to this machine itself
+- then you can launch putty at home to connect to the EasyVPNServer to SSH to the linux machine in your intranet Env.
+- And then you can remote launch EasyVPNClient via SSH to open any other connection like RDP to your server, and the network client like windows remote desktop or MRemoteNG can then connect to your intranet server.
+    
