@@ -44,7 +44,8 @@ Assume you have a linux machine in your intranet env  (e.g company office)
 - And then you can remote launch EasyVPNClient via SSH to open any other connection like RDP to your server, and the network client like windows remote desktop or MRemoteNG can then connect to your intranet server.
 
 ## About Security
-EasyVPNServer acts simply as a switch or connector between 2 networks which can not reach each others directly, it doesn't really take part in the authentication and authorization between your intranet services and network clients. so you can improve security at different levels, 
+EasyVPNServer acts simply as a switch or connector between 2 networks which can not reach each others directly, it doesn't really take part in the authentication and authorization between your intranet services and network clients. so you can improve security at different levels:
+ 
 (1) Keep secret the IP address of your EasyVPNServer.  
 (2) Make your intranet password(s) strong enough, if possible, use private key for authentication.
 (3) Configure firewall for EasyVPNServer to only allow requests from your machine(s) or network segment(s).
